@@ -1,5 +1,7 @@
 # NEXORA AI × Harness² — Safe Integration Plan
 
+**NEXORA agent profile:** [Open the eight-component operating profile](NEXORA_AGENT_PROFILE.md). It defines the proposed system prompt, guardrails, memory policy, tool guidance, six departments, skills, scripts, plugins, task protocol, and evaluation rubric. It is a reviewed starter specification, not yet loaded into a live Harness² runtime.
+
 This repository contains Google's Harness² research framework. The verified GitHub Actions demo proves that the package installs and its deterministic recursion workflow completes. It does **not** yet provide a live NEXORA agent or a connected model.
 
 ## Current verified state
