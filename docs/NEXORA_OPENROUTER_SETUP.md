@@ -26,7 +26,25 @@ References:
 1. Create/sign in to an OpenRouter account: https://openrouter.ai/
 2. Create an API key from the account's API Keys page.
 3. Do not paste the key into ChatGPT, GitHub source files, commits, screenshots, or issue comments.
-4. In the Codespace terminal, create or edit the untracked `.env` file in the repository root and add:
+
+### Recommended on iPhone: GitHub Codespaces secrets (no terminal paste)
+
+GitHub can inject account-level Codespaces secrets as environment variables. On GitHub, open **Settings → Code, planning, and automation → Codespaces → New secret**. Add the following six secrets, and for each select repository access for `erfanpaimani/harness2`:
+
+| Secret name | Value |
+|---|---|
+| `HARNESS2_CODEX_BASE_URL` | `https://openrouter.ai/api/v1` |
+| `HARNESS2_CODEX_API_KEY` | Your private OpenRouter API key |
+| `HARNESS2_CODEX_MODEL` | `openrouter/free` |
+| `HARNESS2_JUDGE_BASE_URL` | `https://openrouter.ai/api/v1` |
+| `HARNESS2_JUDGE_API_KEY` | The same private OpenRouter API key |
+| `HARNESS2_JUDGE_MODEL` | `openrouter/free` |
+
+After adding the secrets, stop and restart the Codespace so the new values are injected. This is the preferred method because it avoids pasting the API key into the terminal. GitHub's official instructions: https://docs.github.com/en/codespaces/managing-your-codespaces/managing-your-account-specific-secrets-for-github-codespaces
+
+### Alternative: private `.env` file
+
+If you prefer, in the Codespace terminal create or edit the untracked `.env` file in the repository root and add:
 
 ```dotenv
 HARNESS2_CODEX_BASE_URL=https://openrouter.ai/api/v1
