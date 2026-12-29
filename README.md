@@ -67,6 +67,8 @@ https://github.com/user-attachments/assets/76b10548-b14b-4c8f-9aa5-a93662df4d56
 - [NEXORA lead pipeline](docs/NEXORA_LEAD_PIPELINE.md)
 - [NEXORA delivery QA](docs/NEXORA_DELIVERY_QA.md)
 - [NEXORA public prospect shortlist](docs/NEXORA_PROSPECT_SHORTLIST_2026-12-29.md)
+- [NEXORA pilot pricing experiment (Persian)](docs/NEXORA_PRICING_EXPERIMENT_FA.md)
+- [NEXORA Instagram policy & AI disclosure checklist](docs/NEXORA_INSTAGRAM_POLICY_QA.md)
 - [Run a benchmark](#run-a-benchmark)
 - [Experiments](#experiments)
 - [Web access](#web-access)
