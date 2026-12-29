@@ -7,8 +7,10 @@ This repository contains Google's Harness² research framework. The verified Git
 - Python 3.12 environment definition is in `.devcontainer/devcontainer.json`.
 - Codespaces post-create setup installs Harness² and runs the local deterministic demo.
 - GitHub Actions runs the same demo on relevant pushes.
-- Latest verified run: `52454875211` (2 tasks completed, 0 failed).
+- Latest verified run: `52455328978` (commit `158a8f441f0c765750c9464395b085b67d10b66d`; 2 tasks completed, 0 failed).
 - Artifact: `harness2-demo-output`.
+
+Latest verified workflow artifact: [harness2-demo-output](https://github.com/erfanpaimani/harness2/actions/runs/52455328978/artifacts/18116189785) (artifact ID `18116189785`). The workflow installation, demo execution, and artifact upload steps all completed successfully.
 
 ## NEXORA operating principles
 
