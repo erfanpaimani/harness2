@@ -59,6 +59,10 @@ Authentication must be configured in the runtime with Google Cloud Application D
 5. Run the smallest possible model-backed experiment (one task, `k=1`), inspect its evidence, then judge/report using matching run settings.
 6. Only after a successful controlled experiment, consider expanding the task set.
 
+## Lowest-cost model connection path
+
+A separate guide now documents an optional OpenRouter route using its free-model router through the Codex Responses API, plus a matching JobBench judge endpoint: [NEXORA OpenRouter setup](NEXORA_OPENROUTER_SETUP.md). This avoids requiring a Vertex AI project for the initial experiment, but it still requires the owner to create an OpenRouter account/API key and place that key privately in the Codespace `.env`. The key must never be committed. Free inference is rate-limited and model compatibility must be verified by a one-task smoke test. No paid fallback or credit purchase is part of this plan.
+
 ## Important limitation
 
 Harness² is a framework for recursively refining an agent harness; it is not itself a general-purpose always-on agent, a replacement for ChatGPT, or a turnkey NEXORA command center. A separate executor, model endpoint, task adapter, and approval-aware integration are required for live NEXORA operations. This repository does not claim those pieces are connected yet.
