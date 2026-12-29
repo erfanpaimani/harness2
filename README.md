@@ -66,6 +66,7 @@ https://github.com/user-attachments/assets/76b10548-b14b-4c8f-9aa5-a93662df4d56
 - [NEXORA client intake (Persian)](docs/NEXORA_CLIENT_INTAKE_FA.md)
 - [NEXORA lead pipeline](docs/NEXORA_LEAD_PIPELINE.md)
 - [NEXORA delivery QA](docs/NEXORA_DELIVERY_QA.md)
+- [NEXORA public prospect shortlist](docs/NEXORA_PROSPECT_SHORTLIST_2026-12-29.md)
 - [Run a benchmark](#run-a-benchmark)
 - [Experiments](#experiments)
 - [Web access](#web-access)
