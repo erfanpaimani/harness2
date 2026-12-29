@@ -108,6 +108,20 @@ gcloud auth application-default login
 See the [setup guide](docs/SETUP.md) for model settings, authentication
 alternatives, and the [Codex executor](docs/SETUP.md#codex-executor).
 
+## NEXORA offline mode
+
+The repository also includes an executable NEXORA profile-validation mode. It
+checks the NEXORA operating profile and runs the deterministic Harness² demo;
+it does not call a model or require API credentials:
+
+```bash
+nexora-start --output runs/nexora --k 2
+```
+
+This is an executable offline validation harness, not a connected or always-on
+model-backed NEXORA agent. See the [NEXORA agent profile](docs/NEXORA_AGENT_PROFILE.md)
+and [integration plan](docs/NEXORA_HARNESS2_PLAN.md) for activation prerequisites.
+
 ## Run a benchmark
 
 The following example installs LAB and runs one task, then evaluates and reports
