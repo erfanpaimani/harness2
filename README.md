@@ -58,6 +58,7 @@ https://github.com/user-attachments/assets/76b10548-b14b-4c8f-9aa5-a93662df4d56
 - [Install](#install)
 - [NEXORA integration plan](docs/NEXORA_HARNESS2_PLAN.md)
 - [NEXORA agent harness profile](docs/NEXORA_AGENT_PROFILE.md)
+- [NEXORA free model connection (OpenRouter)](docs/NEXORA_OPENROUTER_SETUP.md)
 - [Run a benchmark](#run-a-benchmark)
 - [Experiments](#experiments)
 - [Web access](#web-access)
@@ -119,8 +120,9 @@ nexora-start --output runs/nexora --k 2
 ```
 
 This is an executable offline validation harness, not a connected or always-on
-model-backed NEXORA agent. See the [NEXORA agent profile](docs/NEXORA_AGENT_PROFILE.md)
-and [integration plan](docs/NEXORA_HARNESS2_PLAN.md) for activation prerequisites.
+model-backed NEXORA agent. See the [NEXORA agent profile](docs/NEXORA_AGENT_PROFILE.md),
+[integration plan](docs/NEXORA_HARNESS2_PLAN.md), and the [OpenRouter free model
+connection guide](docs/NEXORA_OPENROUTER_SETUP.md) for activation prerequisites.
 
 ## Run a benchmark
 
