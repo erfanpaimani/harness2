@@ -10,7 +10,7 @@ fi
 
 uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python -e '.[render]'
-.venv/bin/harness2-demo --output runs/demo --k 2
+.venv/bin/nexora-start --output runs/nexora --k 2
 
 echo
-echo "Harness² demo completed. Output: runs/demo"
+echo "NEXORA offline mode completed. Output: runs/nexora"
