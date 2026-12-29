@@ -56,6 +56,7 @@ https://github.com/user-attachments/assets/76b10548-b14b-4c8f-9aa5-a93662df4d56
 - [Video overview](#video-overview)
 - [Harness components](#harness-components)
 - [Install](#install)
+- [NEXORA integration plan](docs/NEXORA_HARNESS2_PLAN.md)
 - [Run a benchmark](#run-a-benchmark)
 - [Experiments](#experiments)
 - [Web access](#web-access)
