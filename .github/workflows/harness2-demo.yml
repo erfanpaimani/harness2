@@ -8,6 +8,7 @@ on:
       - "harness2/**"
       - ".devcontainer/**"
       - ".github/workflows/harness2-demo.yml"
+      - "docs/NEXORA_HARNESS2_PLAN.md"
   workflow_dispatch:
 
 permissions:
