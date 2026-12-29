@@ -1,4 +1,4 @@
-name: Harness2 demo
+name: NEXORA offline harness
 
 on:
   push:
@@ -7,6 +7,7 @@ on:
       - "README.md"
       - "pyproject.toml"
       - "harness2/**"
+      - "scripts/**"
       - ".devcontainer/**"
       - ".github/workflows/harness2-demo.yml"
       - "docs/**"
@@ -16,7 +17,7 @@ permissions:
   contents: read
 
 jobs:
-  demo:
+  nexora-offline:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -28,16 +29,16 @@ jobs:
           enable-cache: true
       - name: Set up Python
         run: uv python install 3.12
-      - name: Install Harness2
+      - name: Install Harness² and NEXORA command
         run: |
           uv venv --python 3.12 .venv
           uv pip install --python .venv/bin/python -e '.[render]'
-      - name: Run local demo
-        run: .venv/bin/harness2-demo --output runs/demo --k 2
-      - name: Upload demo output
+      - name: Start NEXORA offline mode
+        run: .venv/bin/nexora-start --output runs/nexora --k 2
+      - name: Upload NEXORA execution evidence
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: harness2-demo-output
-          path: runs/demo/
+          name: nexora-offline-output
+          path: runs/nexora/
           if-no-files-found: ignore
