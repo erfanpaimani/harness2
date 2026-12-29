@@ -201,6 +201,7 @@ SCRUB_ENV = frozenset(
         "ANTHROPIC_BEDROCK_BASE_URL",
         "CLAUDE_CODE_USE_BEDROCK",
         "OPENAI_API_KEY",
+        "OPENROUTER_API_KEY",
         "GEMINI_API_KEY",
         "GOOGLE_API_KEY",
         "GOOGLE_GENERATIVE_AI_API_KEY",
@@ -231,6 +232,7 @@ def scrub_env(
 # Anthropic provider reads ANTHROPIC_BASE_URL for gateway routing).
 _PROVIDER_KEYS = {
     "openai": ("OPENAI_API_KEY",),
+    "openrouter": ("OPENROUTER_API_KEY",),
     "anthropic": ("ANTHROPIC_API_KEY", "ANTHROPIC_BASE_URL"),
     "google": ("GOOGLE_API_KEY", "GOOGLE_GENERATIVE_AI_API_KEY", "GEMINI_API_KEY"),
     "amazon-bedrock": (
