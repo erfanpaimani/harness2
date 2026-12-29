@@ -31,9 +31,10 @@ harness2-setup = "harness2.cli.setup:main"
 harness2-check = "harness2.cli.check:main"
 harness2-demo = "harness2.cli.demo:main"
 harness2-bridge = "harness2.cli.bridge:main"
+nexora-start = "scripts.nexora_start:main"
 
 [tool.setuptools.packages.find]
-include = ["harness2*"]
+include = ["harness2*", "scripts*"]
 
 [tool.ruff]
 target-version = "py312"
