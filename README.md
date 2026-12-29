@@ -64,6 +64,8 @@ https://github.com/user-attachments/assets/76b10548-b14b-4c8f-9aa5-a93662df4d56
 - [NEXORA demo portfolio](docs/NEXORA_DEMO_PORTFOLIO.md)
 - [NEXORA service sheet (Persian)](docs/NEXORA_SERVICE_SHEET_FA.md)
 - [NEXORA client intake (Persian)](docs/NEXORA_CLIENT_INTAKE_FA.md)
+- [NEXORA lead pipeline](docs/NEXORA_LEAD_PIPELINE.md)
+- [NEXORA delivery QA](docs/NEXORA_DELIVERY_QA.md)
 - [Run a benchmark](#run-a-benchmark)
 - [Experiments](#experiments)
 - [Web access](#web-access)
