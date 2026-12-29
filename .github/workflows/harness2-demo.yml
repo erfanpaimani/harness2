@@ -1,0 +1,41 @@
+name: Harness2 demo
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "pyproject.toml"
+      - "harness2/**"
+      - ".devcontainer/**"
+      - ".github/workflows/harness2-demo.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - name: Set up Python
+        run: uv python install 3.12
+      - name: Install Harness2
+        run: |
+          uv venv --python 3.12 .venv
+          uv pip install --python .venv/bin/python -e '.[render]'
+      - name: Run local demo
+        run: .venv/bin/harness2-demo --output runs/demo --k 2
+      - name: Upload demo output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: harness2-demo-output
+          path: runs/demo/
+          if-no-files-found: ignore
