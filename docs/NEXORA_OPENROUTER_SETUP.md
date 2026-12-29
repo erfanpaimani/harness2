@@ -29,12 +29,14 @@ References:
 
 ### Recommended on iPhone: GitHub Codespaces secrets (no terminal paste)
 
-GitHub can inject account-level Codespaces secrets as environment variables. On GitHub, open **Settings → Code, planning, and automation → Codespaces → New secret**. Add the following six secrets, and for each select repository access for `erfanpaimani/harness2`:
+GitHub can inject account-level Codespaces secrets as environment variables. On GitHub, open **Settings → Code, planning, and automation → Codespaces → New secret**. Add the following eight secrets, and for each select repository access for `erfanpaimani/harness2`:
 
 | Secret name | Value |
 |---|---|
+| `OPENROUTER_API_KEY` | Your private OpenRouter API key (used by the OpenCode improver) |
+| `HARNESS2_SOLVER_MODEL` | `openrouter/openrouter/free` |
 | `HARNESS2_CODEX_BASE_URL` | `https://openrouter.ai/api/v1` |
-| `HARNESS2_CODEX_API_KEY` | Your private OpenRouter API key |
+| `HARNESS2_CODEX_API_KEY` | The same private OpenRouter API key |
 | `HARNESS2_CODEX_MODEL` | `openrouter/free` |
 | `HARNESS2_JUDGE_BASE_URL` | `https://openrouter.ai/api/v1` |
 | `HARNESS2_JUDGE_API_KEY` | The same private OpenRouter API key |
@@ -47,6 +49,9 @@ After adding the secrets, stop and restart the Codespace so the new values are i
 If you prefer, in the Codespace terminal create or edit the untracked `.env` file in the repository root and add:
 
 ```dotenv
+OPENROUTER_API_KEY=PASTE_YOUR_PRIVATE_KEY_HERE
+HARNESS2_SOLVER_MODEL=openrouter/openrouter/free
+
 HARNESS2_CODEX_BASE_URL=https://openrouter.ai/api/v1
 HARNESS2_CODEX_API_KEY=PASTE_YOUR_PRIVATE_KEY_HERE
 HARNESS2_CODEX_MODEL=openrouter/free
@@ -56,7 +61,7 @@ HARNESS2_JUDGE_API_KEY=PASTE_YOUR_PRIVATE_KEY_HERE
 HARNESS2_JUDGE_MODEL=openrouter/free
 ```
 
-Use the same private key for both settings. Replace the placeholder only inside the Codespace. The `.env` file must remain untracked and must never be committed.
+Use the same private key in all three key settings. `HARNESS2_IMPROVER_MODEL` is optional and defaults to `HARNESS2_SOLVER_MODEL`. Replace the placeholder only inside the Codespace. The `.env` file must remain untracked and must never be committed.
 
 ## Install and test
 
